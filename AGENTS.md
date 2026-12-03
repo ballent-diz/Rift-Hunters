@@ -82,3 +82,17 @@ propriétaire puis plan figé (aucune recomposition), une région redessinée pa
 Un agrandissement de la composition (Real-ESRGAN ou autre) n'est jamais une carte finale.
 
 Lire [docs/MAP_GUIDELINES.md](docs/MAP_GUIDELINES.md) avant toute génération ou intégration de map. Ce document conserve les critères du propriétaire : espace de manœuvre, décors variés et à l’échelle du personnage, routes sans collisions, raccords invisibles et rendu net à l’écran.
+
+
+## Directive permanente — REUSE FIRST
+
+Applicable à tous les agents (Codex, Claude…) et à toutes les missions et disciplines, y compris outils, simulation, IA, gameplay, 2D/3D, assets et pipelines.
+
+1. Avant tout développement, rechercher les composants déjà présents dans le dépôt, les bibliothèques, frameworks et projets open source pertinents (notamment GitHub).
+2. Auditer leur qualité, maturité, maintenance, performances, dépendances, sécurité, licence et compatibilité avec le projet. Privilégier les licences permissives et les composants éprouvés.
+3. Récupérer et intégrer les bases légalement réutilisables plutôt que les réécrire. Choisir le mode d'intégration approprié (dépendance, adaptateur ou sources importées), sans accumuler de dépendances inutiles.
+4. Pour recréer un genre ou une mécanique, auditer les jeux de référence : comportement observable, documentation publique, sources autorisées et reverse engineering dans les limites légales. Reproduire les principes fonctionnels sans copier le code, les assets ou les éléments propriétaires non autorisés.
+5. Assembler une base fonctionnelle, la tester, puis la personnaliser et l'enrichir. Développer de zéro uniquement les éléments réellement manquants ou incompatibles ; justifier ce choix brièvement dans la mission ou la PR.
+6. Préserver la modularité, la portabilité et la réutilisabilité entre projets et moteurs. Mutualiser les briques génériques lorsque pertinent.
+7. Documenter les sources (URL et version/commit), licences, obligations d'attribution, modifications et résultats de validation. Conserver les notices de licence requises.
+8. Économiser le temps et les tokens : recherche ciblée, intégration minimale, pas de réinvention ni de suringénierie. Ne pas sacrifier les vérifications essentielles ni les règles de validation du dépôt.
