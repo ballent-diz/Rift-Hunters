@@ -98,3 +98,8 @@ donne un tableau non typé.
 - Pas de chemins implicites (`get_node("../../X")`) : références injectées ou `@export`.
 - Les effets (reliques, synergies, arbre, mutations) sont des `GameplayEffect` composés en données.
 - Commits en français, petits et vérifiés.
+
+
+## Directive permanente — REUSE FIRST
+
+Appliquer la directive REUSE FIRST du fichier `AGENTS.md` avant toute mission, y compris l'audit des jeux de référence, la sélection de bases open source et leur personnalisation. Cette directive est obligatoire.
